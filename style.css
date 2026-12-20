@@ -1,0 +1,37 @@
+main, footer{
+   background-color:#FFF6F0;
+}
+.navbar{
+    background-color:white;
+}
+
+
+.font{
+    font-family:Copperplate;
+    font-size:70px;
+    color:maroon;
+}
+img{
+    width:400px;
+    height:600px;
+    padding:10px;
+}
+
+.logo{
+    width:1130px;
+    height:565px;
+}
+
+p, h1, h2, h3, h4, h5, h6{
+    padding:10px;
+    color:black;
+    font-family:Georgia;
+}
+
+.nav-link{
+    color:black;
+}
+
+.navbar-brand{
+    color:maroon;
+}
